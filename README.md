@@ -57,6 +57,7 @@
 | [**devlog**](https://github.com/Eehnodu/devlog) | 기술 변천 기록. 구조 · 인증 · 실시간 · 로그 등 11개 주제를 단계별 코드와 이유로 정리 |
 | [**base_template**](https://github.com/Eehnodu/base_template) | FastAPI + React 시작 템플릿. 인증 · 관리자 · 공통 UI · 마이그레이션 포함 |
 | [**home_project**](https://github.com/Eehnodu/home_project) | 포트폴리오 사이트 · 관리자 · AI 챗봇. 라즈베리파이 홈서버에서 운영 |
+| [**omnidoc**](https://github.com/Eehnodu/omnidoc) | 한글 · PPT · Word · Excel · PDF 문서를 한곳에서 열고 편집하는 데스크톱 앱 (Tauri). Windows · macOS 설치 파일 제공 |
 
 ---
 
